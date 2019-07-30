@@ -1,4 +1,4 @@
-`package com.waysapp.android.data.local.assetdata;
+package com.waysapp.android.data.local.assetdata;
 
 import android.content.Context;
 
@@ -208,4 +208,3 @@ public class AppAssetHelper implements AssetHelper
         return bankList;
     }
 }
-
